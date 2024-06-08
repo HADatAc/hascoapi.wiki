@@ -1,5 +1,5 @@
 - [Home](https://github.com/HADatAc/hascoapi/wiki)
-- [1. Installation](https://github.com/HADatAc/hascoapi/wiki/Installation)
+- [1. Installation](https://github.com/HADatAc/hascoapi/wiki/1.-Installation)
     - [1.1. Installing HASCO API](https://github.com/HADatAc/hascoapi/wiki/1.1.-Installing-HASCO-API)
     - [1.2. Installing Drupal and MariaDB](https://github.com/HADatAc/hascoapi/wiki/1.2.-Installing-Drupal-and-MariaDB)
     - [1.3. Installing REP, SIR, SEM, and STD Drupal modules](https://github.com/HADatAc/hascoapi/wiki/1.3.-Installing-REP,-SIR,-SEM-and-STD-Drupal-modules)
