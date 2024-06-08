@@ -6,4 +6,4 @@
 - [A. Appendix](https://github.com/HADatAc/hascoapi/wiki/A.-Appendix)
     - [A.1. Installing `git`](https://github.com/HADatAc/hascoapi/wiki/A.1.-Installing-git)
     - [A.2. Installing `docker`](https://github.com/HADatAc/hascoapi/wiki/A.2.-Installing-docker)
-    - [A.3. Installing Java 11 and `sbt`](https://github.com/HADatAc/hascoapi/wiki/A.3.-Installing-Java-11-and-sbt)
+    - [A.3. Installing Java 11 and `sbt`](https://github.com/HADatAc/hascoapi/wiki/A.3.-Installing-Java-11-and-%60sbt%60)
