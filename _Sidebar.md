@@ -5,3 +5,4 @@
     - [1.3. Installing REP, SIR, SEM, and STD Drupal modules](https://github.com/HADatAc/hascoapi/wiki/1.3.-REP,-SIR,-SEM-and-STD-installation)
 - [A. Appendix](https://github.com/HADatAc/hascoapi/wiki/A.-Appendix)
     - [A.1. Installing `git`](https://github.com/HADatAc/hascoapi/wiki/A.1.-Installing-git)
+    - [A.2. Installing `docker`](https://github.com/HADatAc/hascoapi/wiki/A.2.-Installing-docker)
