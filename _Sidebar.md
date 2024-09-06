@@ -1,6 +1,5 @@
 - [Home](https://github.com/HADatAc/hascoapi/wiki)
 - [1. Installation](https://github.com/HADatAc/hascoapi/wiki/1.-Installation)
-modules)
 - [2. Upgrade](https://github.com/HADatAc/hascoapi/wiki/2.-Upgrade)
 - [A. Appendix](https://github.com/HADatAc/hascoapi/wiki/A.-Appendix)
     - [A.1. Installing `git`](https://github.com/HADatAc/hascoapi/wiki/A.1.-Installing-git)
