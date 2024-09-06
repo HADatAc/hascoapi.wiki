@@ -8,7 +8,7 @@ HAScO is an ontology describing how instruments are used to acquire and collect 
 
 It is an API for handling HAScO-based knowledge graphs. The canonical representation of instruments and instrument elements are stored in RDF inside of the Fuseki triple store embedded in HAScO API. 
 
-## Read how do
+## Read also about
 
 1. [Installing HAScO](https://github.com/HADatAc/hascoapi/wiki/1.-Installation)
 2. [Upgrade HAScO](https://github.com/HADatAc/hascoapi/wiki/2.-Upgrade)
