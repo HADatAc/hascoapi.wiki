@@ -3,7 +3,7 @@
 3. [Upgrade](https://github.com/HADatAc/hascoapi/wiki/2.-Upgrade)
 4. [Erasing triplestore content](https://github.com/HADatAc/hascoapi/wiki/3.-Erasing-triplestore-content)
 5. [Backup HAScO API](https://github.com/HADatAc/hascoapi/wiki/4.-Backup-HAScO-API)
-- [Appendix](https://github.com/HADatAc/hascoapi/wiki/A.-Appendix)
+6. [Appendix](https://github.com/HADatAc/hascoapi/wiki/A.-Appendix)
     - [A.1. Installing `git`](https://github.com/HADatAc/hascoapi/wiki/A.1.-Installing-git)
     - [A.2. Installing `docker`](https://github.com/HADatAc/hascoapi/wiki/A.2.-Installing-docker)
     - [A.3. Installing Java 11 and `sbt`](https://github.com/HADatAc/hascoapi/wiki/A.3.-Installing-Java-11-and-sbt)
