@@ -1,5 +1,5 @@
 1. [Home](https://github.com/HADatAc/hascoapi/wiki)
-2. [Installation](https://github.com/HADatAc/hascoapi/wiki/1.-Installation)
+2. [Installation Guide](https://github.com/HADatAc/hascoapi/wiki/1.-Installation)
 3. [Upgrade](https://github.com/HADatAc/hascoapi/wiki/2.-Upgrade)
 4. [Refreshing triplestore content](https://github.com/HADatAc/hascoapi/wiki/3.-Refreshing-triplestore-content)
 5. [Backup HAScO API](https://github.com/HADatAc/hascoapi/wiki/4.-Backup-HAScO-API)
