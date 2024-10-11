@@ -21,7 +21,7 @@ sudo apt-get update
 
 2. Install the Docker packages
 ```bash
-sudo apt-get install docker docker-compose
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
 3. **[OPTIONAL]** Manage Docker as a non-root user on Linux
