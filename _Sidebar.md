@@ -5,6 +5,7 @@
 5. [Backup HAScO API](https://github.com/HADatAc/hascoapi/wiki/4.-Backup-HAScO-API)
 6. [Handling errors](https://github.com/HADatAc/hascoapi/wiki/5.-Handling-errors)
     1. [CreationException](https://github.com/HADatAc/hascoapi/wiki/5.-Handling-errors#1-creationexception)
+    2. [Unable to create injector, see the following errors](https://github.com/HADatAc/hascoapi/wiki/5.-Handling-errors#11-unable-to-create-injector-see-the-following-errors)
 7. Appendix
     1. [Installing `git`](https://github.com/HADatAc/hascoapi/wiki/A.1.-Installing-git)
     2. [Installing `docker`](https://github.com/HADatAc/hascoapi/wiki/A.2.-Installing-docker)
