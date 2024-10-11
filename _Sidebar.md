@@ -4,6 +4,7 @@
 4. [Refreshing triplestore content](https://github.com/HADatAc/hascoapi/wiki/3.-Refreshing-triplestore-content)
 5. [Backup HAScO API](https://github.com/HADatAc/hascoapi/wiki/4.-Backup-HAScO-API)
 6. [Handling errors](https://github.com/HADatAc/hascoapi/wiki/5.-Handling-errors)
+6.1 [CreationException](https://github.com/HADatAc/hascoapi/wiki/5.-Handling-errors#1-creationexception)
 7. Appendix
     1. [Installing `git`](https://github.com/HADatAc/hascoapi/wiki/A.1.-Installing-git)
     2. [Installing `docker`](https://github.com/HADatAc/hascoapi/wiki/A.2.-Installing-docker)
