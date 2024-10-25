@@ -2,7 +2,7 @@
 2. [Installation Guide](https://github.com/HADatAc/hascoapi/wiki/1.-Installation)
 3. [Upgrade](https://github.com/HADatAc/hascoapi/wiki/2.-Upgrade)
 4. [Refreshing triplestore content](https://github.com/HADatAc/hascoapi/wiki/3.-Refreshing-triplestore-content)
-5. [Backup HAScO API](https://github.com/HADatAc/hascoapi/wiki/4.-Backup-HAScO-API)
+5. [Backup HASCO/API](https://github.com/HADatAc/hascoapi/wiki/4.-Backup-HAScO-API)
 6. [Handling errors](https://github.com/HADatAc/hascoapi/wiki/5.-Handling-errors)
     1. [CreationException](https://github.com/HADatAc/hascoapi/wiki/5.-Handling-errors#1-creationexception)
         1. [Unable to create injector, see the following errors](https://github.com/HADatAc/hascoapi/wiki/5.-Handling-errors#11-unable-to-create-injector-see-the-following-errors)
